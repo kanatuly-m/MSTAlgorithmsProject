@@ -15,7 +15,7 @@ public class UnionFind {
 
     public String find(String node) {
         if (!parent.get(node).equals(node)) {
-            parent.put(node, find(parent.get(node)));  // Path compression
+            parent.put(node, find(parent.get(node)));
         }
         return parent.get(node);
     }

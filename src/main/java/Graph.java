@@ -10,13 +10,13 @@ public class Graph {
         this.nodes = new ArrayList<>();
         this.edges = new ArrayList<>();
 
-        // Чтение узлов
+
         JSONArray nodesData = graphData.getJSONArray("nodes");
         for (int i = 0; i < nodesData.length(); i++) {
             this.nodes.add(nodesData.getString(i));
         }
 
-        // Чтение рёбер
+
         JSONArray edgesData = graphData.getJSONArray("edges");
         for (int i = 0; i < edgesData.length(); i++) {
             JSONObject edgeData = edgesData.getJSONObject(i);

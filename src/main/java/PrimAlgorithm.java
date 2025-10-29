@@ -10,7 +10,6 @@ public class PrimAlgorithm {
         int totalCost = 0;
         int operationCount = 0;
 
-        // Начинаем с первого узла
         visited.add(graph.getNodes().get(0));
         for (Edge edge : graph.getEdges()) {
             if (edge.getFrom().equals(graph.getNodes().get(0))) {
